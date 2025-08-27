@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+  <loc>https://www.digitaldeep.site/</loc>
+  <priority>1.00</priority>
+  <changefreq>daily</changefreq>
+</url>
+
+<!-- All Static Pages -->
+<url>
+  <loc>https://www.digitaldeep.site/p/about.html</loc>
+  <priority>0.80</priority>
+  <changefreq>monthly</changefreq>
+</url>
+<url>
+  <loc>https://www.digitaldeep.site/p/contact.html</loc>
+  <priority>0.80</priority>
+  <changefreq>monthly</changefreq>
+</url>
+<url>
+  <loc>https://www.digitaldeep.site/p/privacy-policy.html</loc>
+  <priority>0.80</priority>
+  <changefreq>monthly</changefreq>
+</url>
+
+<!-- Blog Posts Auto Fetch -->
+<url>
+  <loc>https://www.digitaldeep.site/atom.xml?redirect=false&start-index=1&max-results=500</loc>
+  <priority>0.90</priority>
+  <changefreq>daily</changefreq>
+</url>
+
+<!-- More Posts if needed -->
+<url>
+  <loc>https://www.digitaldeep.site/atom.xml?redirect=false&start-index=501&max-results=500</loc>
+  <priority>0.90</priority>
+  <changefreq>daily</changefreq>
+</url>
+
+</urlset>
